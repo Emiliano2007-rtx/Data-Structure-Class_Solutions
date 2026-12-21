@@ -115,6 +115,5 @@ public class A23630127_ArbolesBinarios {
 
         } while (opcion != 7);
 
-        sc.close();
     }
 }
