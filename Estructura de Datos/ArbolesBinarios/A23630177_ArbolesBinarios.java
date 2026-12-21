@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class A23630127_ArbolesBinarios {
+public class A25630177_ArbolesBinarios {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
