@@ -13,15 +13,19 @@ Todos los módulos se alojan en `Estructura de Datos/`, organizados por unidad t
 ### 1. Estructuras Lineales Dinámicas (Listas Enlazadas)
 
 - **`Listas_Simples`**
-  - Implementación base de nodos enlazados unidireccionales.
-  - Inserción: `O(1)` al inicio, `O(n)` al final.
-  - Eliminación, búsqueda y recorrido.
 
-- **`Unidad1_listas_enlazadas`**
+  Implementaciones de las principales variantes de listas enlazadas:
+
   - Lista simplemente enlazada.
   - Lista doblemente enlazada (navegación bidireccional).
   - Lista circular simple.
   - Lista circular doble.
+
+  Incluye operaciones fundamentales de inserción, eliminación, búsqueda y recorrido de nodos.
+
+- **`Unidad1_listas_enlazadas`**
+
+  Implementación de una **agenda utilizando una lista enlazada**, aplicando los conceptos de almacenamiento dinámico y manipulación de nodos para gestionar registros.
 
 ### 2. Recursividad y Estructuras Lineales Restringidas
 
@@ -39,10 +43,10 @@ Todos los módulos se alojan en `Estructura de Datos/`, organizados por unidad t
 
 - **`Unidad_4_Colas`**
 
-  Estructuras FIFO (*First-In, First-Out*) en variantes:
+  Estructuras FIFO (*First-In, First-Out*) en diferentes variantes:
 
   - Cola lineal.
-  - Cola circular (optimización de espacio mediante aritmética modular).
+  - Cola circular (optimización de espacio en arreglos mediante aritmética modular).
   - Bicola (*Deque*).
 
 ### 3. Estructuras Jerárquicas y Algoritmos de Búsqueda
@@ -51,7 +55,7 @@ Todos los módulos se alojan en `Estructura de Datos/`, organizados por unidad t
 
   Árboles Binarios de Búsqueda (ABB) con:
 
-  - Inserción y localización.
+  - Operaciones de inserción y localización.
   - Eliminación por casos (hoja, un hijo, dos hijos).
   - Recorridos en profundidad:
     - Preorden.
@@ -60,10 +64,10 @@ Todos los módulos se alojan en `Estructura de Datos/`, organizados por unidad t
 
 - **`Busquedas`**
 
-  Implementación y contraste de:
+  Implementación y contraste de algoritmos de búsqueda:
 
-  - Búsqueda secuencial (`O(n)`).
-  - Búsqueda binaria (`O(log n)`).
+  - Búsqueda secuencial: `O(n)`.
+  - Búsqueda binaria: `O(log n)`.
 
 ---
 
