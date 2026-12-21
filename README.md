@@ -1,4 +1,4 @@
-# Data-Structure-Class_Solutions
+# Data-Structure-Solutions
 
 **Implementación desde cero de estructuras de datos fundamentales y algoritmos clásicos en Java**, sin dependencias de `java.util.Collections`.
 
