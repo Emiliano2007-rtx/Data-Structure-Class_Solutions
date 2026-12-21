@@ -1,92 +1,84 @@
-Data-Structure-Class_Solutions
+# Data-Structure-Class_Solutions
 
-Implementación desde cero de estructuras de datos fundamentales y algoritmos clásicos en Java, sin dependencias de "java.util.Collections".
+**Implementación desde cero de estructuras de datos fundamentales y algoritmos clásicos en Java**, sin dependencias de `java.util.Collections`.
 
-El repositorio reúne más de 25 soluciones enfocadas en el manejo explícito de memoria dinámica mediante referencias, gestión de arreglos estáticos, recursividad y análisis de complejidad.
+El repositorio reúne más de **25 soluciones** enfocadas en el manejo explícito de memoria dinámica mediante referencias, gestión de arreglos estáticos, recursividad y análisis de complejidad.
 
 ---
 
-Arquitectura y Contenido
+## Arquitectura y Contenido
 
-Todos los módulos se alojan en "Estructura de Datos/", organizados por unidad temática y paradigma de almacenamiento.
+Todos los módulos se alojan en `Estructura de Datos/`, organizados por unidad temática y paradigma de almacenamiento.
 
-1. Estructuras Lineales Dinámicas (Listas Enlazadas)
+### 1. Estructuras Lineales Dinámicas (Listas Enlazadas)
 
-- "Listas_Simples"
-  
+- **`Listas_Simples`**
   - Implementación base de nodos enlazados unidireccionales.
-  - Inserción: (O(1)) al inicio y (O(n)) al final.
+  - Inserción: `O(1)` al inicio, `O(n)` al final.
   - Eliminación, búsqueda y recorrido.
 
-- "Unidad1_listas_enlazadas"
-  
-  Implementaciones completas y aplicaciones prácticas de:
-  
+- **`Unidad1_listas_enlazadas`**
   - Lista simplemente enlazada.
   - Lista doblemente enlazada (navegación bidireccional).
   - Lista circular simple.
   - Lista circular doble.
 
-2. Recursividad y Estructuras Lineales Restringidas
+### 2. Recursividad y Estructuras Lineales Restringidas
 
-- "Unidad_2_Recursividad"
-  
+- **`Unidad_2_Recursividad`**
+
   Resolución de problemas algorítmicos mediante descomposición recursiva y control de pila de llamadas.
 
-- "Unidad_3_pilas"
-  
-  Estructuras LIFO (Last-In, First-Out) sobre arreglos estáticos y nodos dinámicos.
-  
-  - Operaciones "push", "pop" y "peek".
-  - Complejidad (O(1)) en operaciones fundamentales.
+- **`Unidad_3_pilas`**
+
+  Estructuras LIFO (*Last-In, First-Out*) sobre arreglos estáticos y nodos dinámicos.
+
+  - Operaciones `push`, `pop` y `peek`.
+  - Complejidad `O(1)` en operaciones fundamentales.
   - Aplicaciones en evaluación sintáctica y control de flujo.
 
-- "Unidad_4_Colas"
-  
-  Estructuras FIFO (First-In, First-Out) en diferentes variantes:
-  
+- **`Unidad_4_Colas`**
+
+  Estructuras FIFO (*First-In, First-Out*) en variantes:
+
   - Cola lineal.
-  - Cola circular (optimización de espacio en arreglos mediante aritmética modular).
-  - Bicola (Deque).
+  - Cola circular (optimización de espacio mediante aritmética modular).
+  - Bicola (*Deque*).
 
-3. Estructuras Jerárquicas y Algoritmos de Búsqueda
+### 3. Estructuras Jerárquicas y Algoritmos de Búsqueda
 
-- "ArbolesBinarios"
-  
+- **`ArbolesBinarios`**
+
   Árboles Binarios de Búsqueda (ABB) con:
-  
-  - Operaciones de inserción y localización.
+
+  - Inserción y localización.
   - Eliminación por casos (hoja, un hijo, dos hijos).
   - Recorridos en profundidad:
     - Preorden.
     - Inorden.
     - Postorden.
 
-- "Busquedas"
-  
+- **`Busquedas`**
+
   Implementación y contraste de:
-  
-  - Búsqueda secuencial: (O(n)).
-  - Búsqueda binaria: (O(\log n)).
+
+  - Búsqueda secuencial (`O(n)`).
+  - Búsqueda binaria (`O(log n)`).
 
 ---
 
-Entorno y Ejecución
+## Entorno y Ejecución
 
-Característica| Especificación
-Lenguaje| Java
-Versión| JDK 17+
-Compatibilidad| NetBeans, IntelliJ IDEA, Eclipse
-Ejecución| "javac" / "java"
+| Característica | Especificación |
+|:---|:---|
+| **Lenguaje** | Java |
+| **Versión** | JDK 17+ |
+| **Compatibilidad** | NetBeans, IntelliJ IDEA, Eclipse |
+| **Ejecución** | `javac` / `java` |
 
-Clonar repositorio
+### Clonar repositorio
 
+```bash
 git clone https://github.com/Emiliano2007-rtx/Data-Structure-Class_Solutions.git
 
 cd Data-Structure-Class_Solutions
-
-Cada carpeta dentro de "Estructura de Datos/" contiene su propio punto de entrada ("Main.java") para compilar y ejecutar cada solución de forma aislada.
-
----
-
-Usa el código con precaución.
